@@ -1,0 +1,7 @@
+# Cadence lock and backup files
+*.cdslck*
+*.oa-
+*%
+# simulation and run outputs
+simulation/
+*.log
