@@ -1,0 +1,34 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  VLSI_PROJECT
+* Top Cell Name: AOI22
+* View Name:     schematic
+* Netlisted on:  Jan  1 11:32:41 2025
+************************************************************************
+
+*.EQUATION
+*.SCALE METER
+*.MEGA
+.PARAM
+
+
+
+************************************************************************
+* Library Name: VLSI_PROJECT
+* Cell Name:    AOI22
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT AOI22 A B C D Q VDD VSS
+*.PININFO A:I B:I C:I D:I Q:O VDD:B VSS:B
+MM7 Q A net20 VDD pch l=60n w=1.2u m=1
+MM6 Q B net20 VDD pch l=60n w=1.2u m=1
+MM1 net20 D VDD VDD pch l=60n w=1.2u m=1
+MM0 net20 C VDD VDD pch l=60n w=1.2u m=1
+MM5 net26 D VSS VSS nch l=60n w=600n m=1
+MM4 net25 B VSS VSS nch l=60n w=600n m=1
+MM3 Q C net26 VSS nch l=60n w=600n m=1
+MM2 Q A net25 VSS nch l=60n w=600n m=1
+.ENDS
+

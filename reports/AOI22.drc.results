@@ -1,0 +1,104 @@
+AOI22 1000
+DENSITY_RDBS
+0 0 3 Jan  1 11:16:07 2025
+M1.DN.5.density 0
+M2.DN.5.density 0
+M3.DN.5.density 0
+NET_AREA_RATIO_RDBS
+0 0 32 Jan  1 11:16:07 2025
+M1.DN.6.M1.density 0
+M1.DN.6.M2.density 0
+M2.DN.6.M2.density 0
+M1.DN.6.M3.density 0
+M2.DN.6.M3.density 0
+M3.DN.6.M3.density 0
+M2.DN.6.M4.density 0
+M3.DN.6.M4.density 0
+M3.DN.6.M5.density 0
+MOM.A.1.rep 0
+MOM.A.2.rep 0
+IND.DN.1L.M1.density 0
+IND.DN.1H.M1.density 0
+IND.DN.1L.M2.density 0
+IND.DN.1H.M2.density 0
+IND.DN.1L.M3.density 0
+IND.DN.1H.M3.density 0
+IND.DN.1L.M4.density 0
+IND.DN.1H.M4.density 0
+IND.DN.1L.M5.density 0
+IND.DN.1H.M5.density 0
+IND.DN.1L.M6.density 0
+IND.DN.1H.M6.density 0
+IND.DN.1L.M7.density 0
+IND.DN.1H.M7.density 0
+ESD.1g.hv_n.rep 0
+ESD.1g.lv_n.rep 0
+ESD.1g.hv_p.rep 0
+ESD.1g.lv_p.rep 0
+ESD.16g.NMOS.rep 0
+ESD.17g.PMOS.rep 0
+ESD.37g.rep 0
+DENSITY_PRINT_FILES
+0 0 62 Jan  1 11:16:07 2025
+OD.DN.1H.density
+OD.DN.2L.density
+OD.DN.2H_IO.density
+OD.DN.2H_CORE.density
+OD.DN.3L.density
+OD.DN.3H_IO.density
+OD.DN.3H_CORE.density
+PO.DN.1H.density
+PO.DN.2.density
+PO.DN.3.density
+M1.DN.1L.density
+M1.DN.1H.density
+M1.DN.2.density
+M1.DN.4.density
+M2.DN.1L.density
+M2.DN.1H.density
+M2.DN.2.density
+M2.DN.4.density
+M3.DN.1L.density
+M3.DN.1H.density
+M3.DN.2.density
+M3.DN.4.density
+M4.DN.1L.density
+M4.DN.1H.density
+M4.DN.2.density
+M4.DN.4.density
+M5.DN.1L.density
+M5.DN.1H.density
+M5.DN.2.density
+M5.DN.4.density
+M6.DN.1L.density
+M6.DN.1H.density
+M6.DN.2.density
+M6.DN.4.density
+M6.DN.5L.density
+M6.DN.5H.density
+M7.DN.1L.density
+M7.DN.1H.density
+M7.DN.2.density
+M7.DN.4.density
+IND.DN.6.density
+IND.DN.9.M1.density
+IND.DN.9.M2.density
+IND.DN.9.M3.density
+IND.DN.9.M4.density
+IND.DN.9.M5.density
+IND.DN.9.M6.density
+IND.DN.9.M7.density
+IND.DN.7.M1.density
+IND.DN.7.M2.density
+IND.DN.7.M3.density
+IND.DN.7.M4.density
+IND.DN.7.M5.density
+IND.DN.7.M6.density
+IND.DN.8.M1.density
+IND.DN.8.M2.density
+IND.DN.8.M3.density
+IND.DN.8.M4.density
+IND.DN.8.M5.density
+IND.DN.8.M6.density
+AP.DN.1L.density
+AP.DN.1H.density

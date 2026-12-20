@@ -1,0 +1,767 @@
+; DESIGN "AOI22"
+; DATE "Wed Jan  1 11:32:52 2025"
+; VENDOR "Mentor Graphics Corp."
+; PROGRAM "Calibre xRC v2014.1_17.12"
+; CIRCUIT TEMPERATURE 27C
+; NOMINAL TEMPERATURE 27C
+;
+
+
+mgc_rve_device_template "pch_hv25_spw" "D" "G" "S" "B"
+mgc_rve_device_template "pch_hv25_spw_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_hv25_sdnw" "D" "G" "S" "B"
+mgc_rve_device_template "nch_hv25_sdnw_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_hv25_snw" "D" "G" "S" "B"
+mgc_rve_device_template "nch_hv25_snw_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch" "D" "G" "S" "B"
+mgc_rve_device_template "nch_18" "D" "G" "S" "B"
+mgc_rve_device_template "nch_18_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_25" "D" "G" "S" "B"
+mgc_rve_device_template "nch_25_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_33" "D" "G" "S" "B"
+mgc_rve_device_template "nch_33_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_dnw_1tr" "D" "G" "S" "B"
+mgc_rve_device_template "nch_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_w" "D" "G" "S" "B"
+mgc_rve_device_template "nch_w_lvt" "D" "G" "S" "B"
+mgc_rve_device_template "nch_esd18" "D" "G" "S" "B"
+mgc_rve_device_template "nch_esd18_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_hvt" "D" "G" "S" "B"
+mgc_rve_device_template "nch_hvt_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_lpg" "D" "G" "S" "B"
+mgc_rve_device_template "nch_lpghvt" "D" "G" "S" "B"
+mgc_rve_device_template "nch_lpgna" "D" "G" "S" "B"
+mgc_rve_device_template "nch_lvt" "D" "G" "S" "B"
+mgc_rve_device_template "nch_lvt_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_mlvt" "D" "G" "S" "B"
+mgc_rve_device_template "nch_mlvt_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_na" "D" "G" "S" "B"
+mgc_rve_device_template "nch_na18" "D" "G" "S" "B"
+mgc_rve_device_template "nch_na18_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_na25" "D" "G" "S" "B"
+mgc_rve_device_template "nch_na25_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_na25od33" "D" "G" "S" "B"
+mgc_rve_device_template "nch_na25od33_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_na33" "D" "G" "S" "B"
+mgc_rve_device_template "nch_na33_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_na_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_timer" "D" "G" "S" "B"
+mgc_rve_device_template "nch_uhvt" "D" "G" "S" "B"
+mgc_rve_device_template "nch_uhvt_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nch_ulvt" "D" "G" "S" "B"
+mgc_rve_device_template "nch_ulvt_mac" "D" "G" "S" "B"
+mgc_rve_device_template "nchpd_dphcsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpd_dpsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpd_hvtdphcsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpd_hvtdpsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpd_hvtsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpd_lpgdpsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpd_lpgsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpd_lpgtpsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpd_sr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpd_ulpdpsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpd_ulpsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpd_wisr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpd_wosr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpg_dphcsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpg_dpsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpg_hvtdphcsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpg_hvtdpsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpg_hvtsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpg_lpgdpsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpg_lpgsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpg_lpgtpsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpg_sr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpg_ulpdpsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpg_ulpsr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpg_wisr" "D" "G" "S" "B"
+mgc_rve_device_template "nchpg_wosr" "D" "G" "S" "B"
+mgc_rve_device_template "pch" "D" "G" "S" "B"
+mgc_rve_device_template "pch_18" "D" "G" "S" "B"
+mgc_rve_device_template "pch_18_mac" "D" "G" "S" "B"
+mgc_rve_device_template "pch_25" "D" "G" "S" "B"
+mgc_rve_device_template "pch_25_mac" "D" "G" "S" "B"
+mgc_rve_device_template "pch_33" "D" "G" "S" "B"
+mgc_rve_device_template "pch_33_mac" "D" "G" "S" "B"
+mgc_rve_device_template "pch_edc" "D" "G" "S" "B"
+mgc_rve_device_template "pch_hvt" "D" "G" "S" "B"
+mgc_rve_device_template "pch_hvt_mac" "D" "G" "S" "B"
+mgc_rve_device_template "pch_lpg" "D" "G" "S" "B"
+mgc_rve_device_template "pch_lpghvt" "D" "G" "S" "B"
+mgc_rve_device_template "pch_lvt" "D" "G" "S" "B"
+mgc_rve_device_template "pch_lvt_mac" "D" "G" "S" "B"
+mgc_rve_device_template "pch_mac" "D" "G" "S" "B"
+mgc_rve_device_template "pch_mlvt" "D" "G" "S" "B"
+mgc_rve_device_template "pch_mlvt_mac" "D" "G" "S" "B"
+mgc_rve_device_template "pch_timer" "D" "G" "S" "B"
+mgc_rve_device_template "pch_uhvt" "D" "G" "S" "B"
+mgc_rve_device_template "pch_uhvt_mac" "D" "G" "S" "B"
+mgc_rve_device_template "pch_ulvt" "D" "G" "S" "B"
+mgc_rve_device_template "pch_ulvt_mac" "D" "G" "S" "B"
+mgc_rve_device_template "pch_w" "D" "G" "S" "B"
+mgc_rve_device_template "pch_w_lvt" "D" "G" "S" "B"
+mgc_rve_device_template "pchpu_dphcsr" "D" "G" "S" "B"
+mgc_rve_device_template "pchpu_dpsr" "D" "G" "S" "B"
+mgc_rve_device_template "pchpu_hvtdphcsr" "D" "G" "S" "B"
+mgc_rve_device_template "pchpu_hvtdpsr" "D" "G" "S" "B"
+mgc_rve_device_template "pchpu_hvtsr" "D" "G" "S" "B"
+mgc_rve_device_template "pchpu_lpgdpsr" "D" "G" "S" "B"
+mgc_rve_device_template "pchpu_lpgsr" "D" "G" "S" "B"
+mgc_rve_device_template "pchpu_lpgtpsr" "D" "G" "S" "B"
+mgc_rve_device_template "pchpu_sr" "D" "G" "S" "B"
+mgc_rve_device_template "pchpu_ulpdpsr" "D" "G" "S" "B"
+mgc_rve_device_template "pchpu_ulpsr" "D" "G" "S" "B"
+mgc_rve_device_template "pchpu_wisr" "D" "G" "S" "B"
+mgc_rve_device_template "pchpu_wosr" "D" "G" "S" "B"
+mgc_rve_device_template "npn10" "c" "b" "e"
+mgc_rve_device_template "npn10_mis" "c" "b" "e"
+mgc_rve_device_template "npn10_s" "c" "b" "e"
+mgc_rve_device_template "npn10_s_mis" "c" "b" "e"
+mgc_rve_device_template "npn2" "c" "b" "e"
+mgc_rve_device_template "npn2_mis" "c" "b" "e"
+mgc_rve_device_template "npn2_s" "c" "b" "e"
+mgc_rve_device_template "npn2_s_mis" "c" "b" "e"
+mgc_rve_device_template "npn5" "c" "b" "e"
+mgc_rve_device_template "npn5_mis" "c" "b" "e"
+mgc_rve_device_template "npn5_s" "c" "b" "e"
+mgc_rve_device_template "npn5_s_mis" "c" "b" "e"
+mgc_rve_device_template "pnp10" "c" "b" "e"
+mgc_rve_device_template "pnp10_mis" "c" "b" "e"
+mgc_rve_device_template "pnp10_s" "c" "b" "e"
+mgc_rve_device_template "pnp10_s_mis" "c" "b" "e"
+mgc_rve_device_template "pnp2" "c" "b" "e"
+mgc_rve_device_template "pnp2_mis" "c" "b" "e"
+mgc_rve_device_template "pnp2_s" "c" "b" "e"
+mgc_rve_device_template "pnp2_s_mis" "c" "b" "e"
+mgc_rve_device_template "pnp5" "c" "b" "e"
+mgc_rve_device_template "pnp5_mis" "c" "b" "e"
+mgc_rve_device_template "pnp5_s" "c" "b" "e"
+mgc_rve_device_template "pnp5_s_mis" "c" "b" "e"
+mgc_rve_device_template "ndio" "pos" "neg"
+mgc_rve_device_template "ndio_18" "pos" "neg"
+mgc_rve_device_template "ndio_25" "pos" "neg"
+mgc_rve_device_template "ndio_33" "pos" "neg"
+mgc_rve_device_template "ndio_esd" "pos" "neg"
+mgc_rve_device_template "ndio_hvt" "pos" "neg"
+mgc_rve_device_template "ndio_lpg" "pos" "neg"
+mgc_rve_device_template "ndio_lpghvt" "pos" "neg"
+mgc_rve_device_template "ndio_lpgna" "pos" "neg"
+mgc_rve_device_template "ndio_lvt" "pos" "neg"
+mgc_rve_device_template "ndio_mlvt" "pos" "neg"
+mgc_rve_device_template "ndio_na" "pos" "neg"
+mgc_rve_device_template "ndio_na18" "pos" "neg"
+mgc_rve_device_template "ndio_na25" "pos" "neg"
+mgc_rve_device_template "ndio_na25od33" "pos" "neg"
+mgc_rve_device_template "ndio_na33" "pos" "neg"
+mgc_rve_device_template "ndio_w" "pos" "neg"
+mgc_rve_device_template "nwdio" "pos" "neg"
+mgc_rve_device_template "nwdio_18" "pos" "neg"
+mgc_rve_device_template "nwdio_25" "pos" "neg"
+mgc_rve_device_template "nwdio_33" "pos" "neg"
+mgc_rve_device_template "pdio" "pos" "neg"
+mgc_rve_device_template "pdio_18" "pos" "neg"
+mgc_rve_device_template "pdio_25" "pos" "neg"
+mgc_rve_device_template "pdio_33" "pos" "neg"
+mgc_rve_device_template "pdio_hvt" "pos" "neg"
+mgc_rve_device_template "pdio_lpg" "pos" "neg"
+mgc_rve_device_template "pdio_lpghvt" "pos" "neg"
+mgc_rve_device_template "pdio_lvt" "pos" "neg"
+mgc_rve_device_template "pdio_mlvt" "pos" "neg"
+mgc_rve_device_template "pdio_w" "pos" "neg"
+mgc_rve_device_template "CM" "pos" "neg"
+mgc_rve_device_template "crtmom" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "crtmom_rf" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "crtmom_mx" "PLUS1" "MINUS1" "PLUS2" "MINUS2" "BULK"
+mgc_rve_device_template "lincap" "PLUS" "MINUS"
+mgc_rve_device_template "lincap_25" "PLUS" "MINUS"
+mgc_rve_device_template "lincap_rf" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "lincap_rf_25" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "lowcpad_d0" "APAD" "AVSS"
+mgc_rve_device_template "lowcpad_d15" "APAD" "AVSS"
+mgc_rve_device_template "lowcpad_d23" "APAD" "AVSS"
+mgc_rve_device_template "mimcap_sin" "PLUS" "MINUS"
+mgc_rve_device_template "mimcap_sin_3t" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "mimcap_um_sin_rf" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "mimcap_woum_sin_rf" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "moscap_rf" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "moscap_rf18" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "moscap_rf18_nw" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "moscap_rf25" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "moscap_rf25_nw" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "moscap_rf33" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "moscap_rf33_nw" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "moscap_rf_hvt" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "moscap_rf_hvt_nw" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "moscap_rf_nw" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "ndio_hia_rf" "PLUS" "MINUS"
+mgc_rve_device_template "nmos_rf" "D" "G" "S" "B"
+mgc_rve_device_template "nmos_rf_18" "D" "G" "S" "B"
+mgc_rve_device_template "nmos_rf_18_6t" "D" "G" "S" "B" "NG" "PG"
+mgc_rve_device_template "nmos_rf_25" "D" "G" "S" "B"
+mgc_rve_device_template "nmos_rf_25_6t" "D" "G" "S" "B" "NG" "PG"
+mgc_rve_device_template "nmos_rf_33" "D" "G" "S" "B"
+mgc_rve_device_template "nmos_rf_33_6t" "D" "G" "S" "B" "NG" "PG"
+mgc_rve_device_template "nmos_rf_6t" "D" "G" "S" "B" "NG" "PG"
+mgc_rve_device_template "nmos_rf_hvt" "D" "G" "S" "B"
+mgc_rve_device_template "nmos_rf_hvt_6t" "D" "G" "S" "B" "NG" "PG"
+mgc_rve_device_template "nmos_rf_lvt" "D" "G" "S" "B"
+mgc_rve_device_template "nmos_rf_lvt_6t" "D" "G" "S" "B" "NG" "PG"
+mgc_rve_device_template "nmos_rf_mlvt" "D" "G" "S" "B"
+mgc_rve_device_template "nmos_rf_mlvt_6t" "D" "G" "S" "B" "NG" "PG"
+mgc_rve_device_template "nmos_rf_na18" "D" "G" "S" "B"
+mgc_rve_device_template "nmoscap" "PLUS" "MINUS"
+mgc_rve_device_template "nmoscap_18" "PLUS" "MINUS"
+mgc_rve_device_template "nmoscap_25" "PLUS" "MINUS"
+mgc_rve_device_template "nmoscap_33" "PLUS" "MINUS"
+mgc_rve_device_template "nmoscap_lpg" "PLUS" "MINUS"
+mgc_rve_device_template "pdio_hia_rf" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "pmos_rf" "D" "G" "S" "B"
+mgc_rve_device_template "pmos_rf_18" "D" "G" "S" "B"
+mgc_rve_device_template "pmos_rf_18_5t" "D" "G" "S" "B" "PG"
+mgc_rve_device_template "pmos_rf_18_nw" "D" "G" "S" "B"
+mgc_rve_device_template "pmos_rf_18_nw_5t" "D" "G" "S" "B" "PG"
+mgc_rve_device_template "pmos_rf_25" "D" "G" "S" "B"
+mgc_rve_device_template "pmos_rf_25_5t" "D" "G" "S" "B" "PG"
+mgc_rve_device_template "pmos_rf_25_nw" "D" "G" "S" "B"
+mgc_rve_device_template "pmos_rf_25_nw_5t" "D" "G" "S" "B" "PG"
+mgc_rve_device_template "pmos_rf_33_nw" "D" "G" "S" "B"
+mgc_rve_device_template "pmos_rf_33" "D" "G" "S" "B"
+mgc_rve_device_template "pmos_rf_33_5t" "D" "G" "S" "B" "PG"
+mgc_rve_device_template "pmos_rf_33_nw_5t" "D" "G" "S" "B" "PG"
+mgc_rve_device_template "pmos_rf_5t" "D" "G" "S" "B" "PG"
+mgc_rve_device_template "pmos_rf_hvt" "D" "G" "S" "B"
+mgc_rve_device_template "pmos_rf_hvt_5t" "D" "G" "S" "B" "PG"
+mgc_rve_device_template "pmos_rf_hvt_nw" "D" "G" "S" "B"
+mgc_rve_device_template "pmos_rf_hvt_nw_5t" "D" "G" "S" "B" "PG"
+mgc_rve_device_template "pmos_rf_lvt" "D" "G" "S" "B"
+mgc_rve_device_template "pmos_rf_lvt_5t" "D" "G" "S" "B" "PG"
+mgc_rve_device_template "pmos_rf_lvt_nw" "D" "G" "S" "B"
+mgc_rve_device_template "pmos_rf_lvt_nw_5t" "D" "G" "S" "B" "PG"
+mgc_rve_device_template "pmos_rf_mlvt" "D" "G" "S" "B"
+mgc_rve_device_template "pmos_rf_mlvt_5t" "D" "G" "S" "B" "PG"
+mgc_rve_device_template "pmos_rf_mlvt_nw" "D" "G" "S" "B"
+mgc_rve_device_template "pmos_rf_mlvt_nw_5t" "D" "G" "S" "B" "PG"
+mgc_rve_device_template "pmos_rf_nw" "D" "G" "S" "B"
+mgc_rve_device_template "pmos_rf_nw_5t" "D" "G" "S" "B" "PG"
+mgc_rve_device_template "pmoscap_rf" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "pmoscap_rf18" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "pmoscap_rf25" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "probe1" "TOP" "BULK"
+mgc_rve_device_template "probe2" "TOP" "BULK"
+mgc_rve_device_template "probe3" "TOP" "BULK"
+mgc_rve_device_template "probe4" "TOP" "BULK"
+mgc_rve_device_template "probe5" "TOP" "BULK"
+mgc_rve_device_template "rm1w" "PLUS" "MINUS"
+mgc_rve_device_template "rm10" "PLUS" "MINUS"
+mgc_rve_device_template "rmxw" "PLUS" "MINUS"
+mgc_rve_device_template "rmzw" "PLUS" "MINUS"
+mgc_rve_device_template "rnodl" "PLUS" "MINUS"
+mgc_rve_device_template "rnodl_m" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rnods" "PLUS" "MINUS"
+mgc_rve_device_template "rnods_m" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rnodwo" "PLUS" "MINUS"
+mgc_rve_device_template "rnodwo_m" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rnpolyl" "PLUS" "MINUS"
+mgc_rve_device_template "rnpolyl_m" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rnpolys" "PLUS" "MINUS"
+mgc_rve_device_template "rnpolys_m" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rnpolywo" "PLUS" "MINUS"
+mgc_rve_device_template "rnpolywo_m" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rnwod" "PLUS" "MINUS"
+mgc_rve_device_template "rnwod_m" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rnwsti" "PLUS" "MINUS"
+mgc_rve_device_template "rnwsti_m" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rpodl" "PLUS" "MINUS"
+mgc_rve_device_template "rpodl_m" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rpods" "PLUS" "MINUS"
+mgc_rve_device_template "rpods_m" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rpodwo" "PLUS" "MINUS"
+mgc_rve_device_template "rpodwo_m" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rppolyl" "PLUS" "MINUS"
+mgc_rve_device_template "rppolyl_m" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rppolyl_rf" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rppolys" "PLUS" "MINUS"
+mgc_rve_device_template "rppolys_m" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rppolys_rf" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rppolywo" "PLUS" "MINUS"
+mgc_rve_device_template "rppolywo_m" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "rppolywo_rf" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "sbd_rf" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "sbd_rf_nw" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "xjvar" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "xjvar_nw" "PLUS" "MINUS" "BULK"
+mgc_rve_device_template "v" "P" "M"
+mgc_rve_device_template "f" "P" "M"
+mgc_rve_parasitic_template "c" "r" "l" "k" "h"
+
+mgc_rve_cell_start "AOI22" "VDD" "VSS" "Q" "C" "D" "A" "B"
+mr_pi "nch" "MM3" '( "MM3_d" "MM3_g" "MM3_s" "MM3_b") '( ("l" 6e-08) ("w" 6e-07) ("ad" 1.05e-13) ("as" 4.5e-14) ("pd" 1.55e-06) ("ps" 7.5e-07) ("nrd" 0.291667) ("nrs" 0.125) ("sa" 1.75e-07) ("sb" 3.85e-07) ("sca" 1.56147) ("scb" 1.35576e-05) ("scc" 1.51433e-10) ("lpe" 2) ) '(0.605 1.5)
+mr_pi "nch" "MM5" '( "MM5_d" "MM5_g" "MM5_s" "MM5_b") '( ("l" 6e-08) ("w" 6e-07) ("ad" 4.5e-14) ("as" 1.05e-13) ("pd" 7.5e-07) ("ps" 1.55e-06) ("nrd" 0.125) ("nrs" 0.291667) ("sa" 3.85e-07) ("sb" 1.75e-07) ("sca" 1.34659) ("scb" 2.51082e-06) ("scc" 3.27834e-12) ("lpe" 2) ) '(0.815 1.5)
+mr_pi "nch" "MM2" '( "MM2_d" "MM2_g" "MM2_s" "MM2_b") '( ("l" 6e-08) ("w" 6e-07) ("ad" 1.05e-13) ("as" 4.5e-14) ("pd" 1.55e-06) ("ps" 7.5e-07) ("nrd" 0.291667) ("nrs" 0.125) ("sa" 1.75e-07) ("sb" 3.85e-07) ("sca" 1.119) ("scb" 6.60399e-07) ("scc" 5.97985e-13) ("lpe" 2) ) '(2.985 1.5)
+mr_pi "nch" "MM4" '( "MM4_d" "MM4_g" "MM4_s" "MM4_b") '( ("l" 6e-08) ("w" 6e-07) ("ad" 4.5e-14) ("as" 1.05e-13) ("pd" 7.5e-07) ("ps" 1.55e-06) ("nrd" 0.125) ("nrs" 0.291667) ("sa" 3.85e-07) ("sb" 1.75e-07) ("sca" 1.19485) ("scb" 8.10363e-07) ("scc" 6.17099e-13) ("lpe" 2) ) '(3.195 1.5)
+mr_pi "pch" "MM0" '( "MM0_d" "MM0_g" "MM0_s" "MM0_b") '( ("l" 6e-08) ("w" 1.2e-06) ("ad" 1.2e-13) ("as" 2.1e-13) ("pd" 1.4e-06) ("ps" 2.75e-06) ("nrd" 0.0833333) ("nrs" 0.145833) ("sa" 1.75e-07) ("sb" 4.35e-07) ("sca" 3.67257) ("scb" 0.00112039) ("scc" 7.33073e-06) ("lpe" 3) ) '(0.56 3.9)
+mr_pi "pch" "MM1" '( "MM1_d" "MM1_g" "MM1_s" "MM1_b") '( ("l" 6e-08) ("w" 1.2e-06) ("ad" 1.2e-13) ("as" 2.1e-13) ("pd" 1.4e-06) ("ps" 2.75e-06) ("nrd" 0.0833333) ("nrs" 0.145833) ("sa" 4.35e-07) ("sb" 1.75e-07) ("sca" 3.39545) ("scb" 0.0011019) ("scc" 7.33034e-06) ("lpe" 3) ) '(0.82 3.9)
+mr_pi "pch" "MM7" '( "MM7_d" "MM7_g" "MM7_s" "MM7_b") '( ("l" 6e-08) ("w" 1.2e-06) ("ad" 1.2e-13) ("as" 2.1e-13) ("pd" 1.4e-06) ("ps" 2.75e-06) ("nrd" 0.0833333) ("nrs" 0.145833) ("sa" 1.75e-07) ("sb" 4.35e-07) ("sca" 3.97943) ("scb" 0.00118606) ("scc" 7.33854e-06) ("lpe" 3) ) '(2.94 3.9)
+mr_pi "pch" "MM6" '( "MM6_d" "MM6_g" "MM6_s" "MM6_b") '( ("l" 6e-08) ("w" 1.2e-06) ("ad" 1.2e-13) ("as" 2.1e-13) ("pd" 1.4e-06) ("ps" 2.75e-06) ("nrd" 0.0833333) ("nrs" 0.145833) ("sa" 4.35e-07) ("sb" 1.75e-07) ("sca" 5.04299) ("scb" 0.00193344) ("scc" 8.39808e-06) ("lpe" 3) ) '(3.2 3.9)
+
+mr_ni "VDD" 132.825 5.58049e-16 6.25415e-16 '( "MM0_b" "MM1_b" "MM6_b" "MM7_b" "MM0_s" "MM1_s" )
+mr_pp 'c "ciVDD_28" '("VDD_55" "VSS") 0.00404017f
+mr_pp 'c "ciVDD_29" '("VDD_54" "VSS") 0.00404017f
+mr_pp 'c "ciVDD_30" '("VDD_53" "VSS") 0.00404017f
+mr_pp 'c "ciVDD_31" '("VDD_52" "VSS") 0.0095788f
+mr_pp 'c "ciVDD_32" '("VDD" "VSS") 0.0278306f
+mr_pp 'c "ciVDD_33" '("c_13_p" "VSS") 0.0363269f
+mr_pp 'c "ciVDD_34" '("c_12_p" "VSS") 0.0705019f
+mr_pp 'c "ciVDD_35" '("VDD_44" "VSS") 0.00787123f
+mr_pp 'c "ciVDD_36" '("c_8_p" "VSS") 0.0453875f
+mr_pp 'c "ciVDD_37" '("VDD_35" "VSS") 0.00758311f
+mr_pp 'c "ciVDD_38" '("VDD_34" "VSS") 0.103154f
+mr_pp 'c "ciVDD_39" '("VDD_33" "VSS") 0.0254874f
+mr_pp 'c "ciVDD_40" '("c_4_p" "VSS") 1.96046e-19
+mr_pp 'c "ciVDD_41" '("c_3_p" "VSS") 0.0385669f
+mr_pp 'c "ciVDD_42" '("c_2_p" "VSS") 0.0259345f
+mr_pp 'c "ciVDD_43" '("c_1_p" "VSS") 0.0231723f
+mr_pp 'c "ciVDD_44" '("VDD_13" "VSS") 0.00758311f
+mr_pp 'c "ciVDD_45" '("VDD_12" "VSS") 0.0237133f
+mr_pp 'c "ciVDD_46" '("VDD_11" "VSS") 0.0365093f
+mr_pp 'c "ciVDD_47" '("c_21_p" "VSS") 0.0565309f
+mr_pp 'r "rVDD_48" '("VDD_48" "VDD") 0.283064
+mr_pp 'r "rVDD_49" '("VDD_47" "VDD_55") 0.0716458
+mr_pp 'r "rVDD_50" '("c_13_p" "VDD_48") 0.0945355
+mr_pp 'r "rVDD_51" '("c_13_p" "VDD_47") 0.380307
+mr_pp 'r "rVDD_52" '("c_12_p" "VDD_55") 0.0186195
+mr_pp 'r "rVDD_53" '("VDD_44" "c_12_p") 1.00613
+mr_pp 'r "rVDD_54" '("c_8_p" "VDD_42") 0.433227
+mr_pp 'r "rVDD_55" '("c_8_p" "c_9_p") 8.66667
+mr_pp 'r "rVDD_56" '("VDD_36" "VDD_44") 0.0980153
+mr_pp 'r "rVDD_57" '("VDD_36" "VDD_42") 0.130656
+mr_pp 'r "rVDD_58" '("VDD_34" "VDD_55") 0.0716458
+mr_pp 'r "rVDD_59" '("VDD_34" "VDD_35") 1.28053
+mr_pp 'r "rVDD_60" '("VDD_33" "VDD_35") 0.0945355
+mr_pp 'r "rVDD_61" '("VDD_32" "VDD_54") 0.0716458
+mr_pp 'r "rVDD_62" '("VDD_32" "VDD_33") 0.298468
+mr_pp 'r "rVDD_63" '("c_4_p" "MM1_s") 1.40667
+mr_pp 'r "rVDD_64" '("c_4_p" "VDD_30") 8.66667
+mr_pp 'r "rVDD_65" '("c_3_p" "VDD_30") 0.662163
+mr_pp 'r "rVDD_66" '("c_3_p" "c_4_p") 8.66667
+mr_pp 'r "rVDD_67" '("VDD_24" "VDD_54") 0.0716458
+mr_pp 'r "rVDD_68" '("VDD_24" "VDD_30") 0.987989
+mr_pp 'r "rVDD_69" '("VDD_23" "VDD_53") 0.0716458
+mr_pp 'r "rVDD_70" '("c_2_p" "VDD_54") 0.0186195
+mr_pp 'r "rVDD_71" '("c_2_p" "VDD_23") 0.414005
+mr_pp 'r "rVDD_72" '("VDD_17" "MM0_s") 1.40667
+mr_pp 'r "rVDD_73" '("VDD_17" "VDD_20") 8.66667
+mr_pp 'r "rVDD_74" '("c_1_p" "VDD_20") 0.662163
+mr_pp 'r "rVDD_75" '("c_1_p" "VDD_17") 8.66667
+mr_pp 'r "rVDD_76" '("VDD_14" "VDD_53") 0.0186195
+mr_pp 'r "rVDD_77" '("VDD_14" "VDD_20") 0.987989
+mr_pp 'r "rVDD_78" '("VDD_12" "VDD_53") 0.0716458
+mr_pp 'r "rVDD_79" '("VDD_12" "VDD_13") 0.356237
+mr_pp 'r "rVDD_80" '("VDD_11" "VDD_13") 0.0945355
+mr_pp 'r "rVDD_81" '("VDD_11" "VDD_52") 0.621007
+mr_pp 'r "rVDD_82" '("c_21_p" "VDD_8") 0.433227
+mr_pp 'r "rVDD_83" '("c_21_p" "VDD_5") 8.66667
+mr_pp 'r "rVDD_84" '("VDD_2" "VDD_52") 0.103178
+mr_pp 'r "rVDD_85" '("VDD_2" "VDD_8") 0.130656
+mr_pp 'r "rVDD_86" '("MM0_b" "c_9_p") 25.32
+mr_pp 'r "rVDD_87" '("MM0_b" "VDD_5") 25.32
+mr_pp 'r "rVDD_88" '("MM0_b" "VDD_42") 8.66667
+mr_pp 'r "rVDD_89" '("MM0_b" "VDD_8") 8.66667
+mr_pp 'r "rVDD_90" '("MM6_b" "MM0_b") 0.01
+mr_pp 'r "rVDD_91" '("MM7_b" "MM0_b") 0.01
+mr_pp 'r "rVDD_92" '("MM1_b" "MM0_b") 0.01
+
+
+mr_ni "VSS" 50.3999 6.67626e-16 2.41165e-16 '( "MM2_b" "MM3_b" "MM4_b" "MM5_b" "MM4_s" "MM5_s" )
+mr_pp 'c "ciVSS_23" '("VSS_49" "VSS") 0.0221774f
+mr_pp 'c "ciVSS_24" '("VSS_48" "VSS") 0.00396227f
+mr_pp 'c "ciVSS_25" '("VSS_47" "VSS") 0.00396227f
+mr_pp 'c "ciVSS_26" '("VSS_46" "VSS") 0.00404017f
+mr_pp 'c "ciVSS_27" '("c_32_p" "VSS") 0.0304779f
+mr_pp 'c "ciVSS_28" '("VSS_39" "VSS") 0.0626273f
+mr_pp 'c "ciVSS_29" '("c_39_p" "VSS") 0.0277924f
+mr_pp 'c "ciVSS_30" '("VSS_32" "VSS") 0.00847184f
+mr_pp 'c "ciVSS_31" '("VSS_30" "VSS") 0.00800985f
+mr_pp 'c "ciVSS_32" '("VSS_28" "VSS") 0.0714863f
+mr_pp 'c "ciVSS_33" '("VSS_27" "VSS") 8.45269e-19
+mr_pp 'c "ciVSS_34" '("VSS_25" "VSS") 0.00404017f
+mr_pp 'c "ciVSS_35" '("VSS_24" "VSS") 5.13791e-19
+mr_pp 'c "ciVSS_36" '("c_37_p" "VSS") 8.57028e-20
+mr_pp 'c "ciVSS_37" '("c_36_p" "VSS") 0.0203046f
+mr_pp 'c "ciVSS_38" '("c_34_p" "VSS") 0.189313f
+mr_pp 'c "ciVSS_39" '("c_31_p" "VSS") 8.2077e-20
+mr_pp 'c "ciVSS_40" '("c_30_p" "VSS") 0.0471921f
+mr_pp 'c "ciVSS_41" '("c_42_p" "VSS") 0.00653185f
+mr_pp 'c "ciVSS_42" '("VSS_6" "VSS") 0.0074895f
+mr_pp 'c "ciVSS_43" '("VSS_5" "VSS") 0.00758311f
+mr_pp 'c "ciVSS_44" '("c_29_p" "VSS") 0.0832036f
+mr_pp 'c "ciVSS_45" '("VSS_3" "VSS") 0.0574332f
+mr_pp 'r "rVSS_46" '("VSS_39" "VSS") 0.688403
+mr_pp 'r "rVSS_47" '("VSS_37" "VSS_49") 0.385121
+mr_pp 'r "rVSS_48" '("VSS_32" "VSS_49") 0.0991376
+mr_pp 'r "rVSS_49" '("VSS_32" "c_39_p") 0.140971
+mr_pp 'r "rVSS_50" '("VSS_31" "VSS_48") 0.0716458
+mr_pp 'r "rVSS_51" '("VSS_30" "VSS_37") 0.0945355
+mr_pp 'r "rVSS_52" '("VSS_30" "VSS_31") 0.185323
+mr_pp 'r "rVSS_53" '("VSS_29" "VSS_47") 0.0716458
+mr_pp 'r "rVSS_54" '("VSS_28" "VSS_39") 0.0945355
+mr_pp 'r "rVSS_55" '("VSS_28" "VSS_29") 0.773994
+mr_pp 'r "rVSS_56" '("VSS_27" "VSS_48") 0.0186195
+mr_pp 'r "rVSS_57" '("VSS_26" "VSS_47") 0.0186195
+mr_pp 'r "rVSS_58" '("VSS_26" "VSS_27") 0.149234
+mr_pp 'r "rVSS_59" '("VSS_24" "VSS_48") 0.0716458
+mr_pp 'r "rVSS_60" '("VSS_24" "VSS_25") 0.103563
+mr_pp 'r "rVSS_61" '("c_37_p" "MM4_s") 2.81333
+mr_pp 'r "rVSS_62" '("c_36_p" "c_37_p") 8.66667
+mr_pp 'r "rVSS_63" '("VSS_19" "VSS_25") 0.0945355
+mr_pp 'r "rVSS_64" '("VSS_19" "c_36_p") 0.683589
+mr_pp 'r "rVSS_65" '("VSS_18" "VSS_46") 0.0716458
+mr_pp 'r "rVSS_66" '("c_34_p" "VSS_47") 0.0716458
+mr_pp 'r "rVSS_67" '("c_34_p" "VSS_18") 2.69808
+mr_pp 'r "rVSS_68" '("c_31_p" "MM5_s") 2.81333
+mr_pp 'r "rVSS_69" '("c_30_p" "c_31_p") 8.66667
+mr_pp 'r "rVSS_70" '("VSS_12" "VSS_46") 0.0186195
+mr_pp 'r "rVSS_71" '("VSS_12" "c_30_p") 0.919475
+mr_pp 'r "rVSS_72" '("VSS_6" "c_32_p") 0.0626533
+mr_pp 'r "rVSS_73" '("VSS_6" "c_42_p") 0.207002
+mr_pp 'r "rVSS_74" '("c_29_p" "VSS_46") 0.0716458
+mr_pp 'r "rVSS_75" '("c_29_p" "VSS_5") 1.14092
+mr_pp 'r "rVSS_76" '("VSS_3" "c_42_p") 0.0945355
+mr_pp 'r "rVSS_77" '("VSS_2" "VSS_5") 0.0945355
+mr_pp 'r "rVSS_78" '("VSS_2" "VSS_3") 0.910673
+mr_pp 'r "rVSS_79" '("MM3_b" "c_32_p") 8.66667
+mr_pp 'r "rVSS_80" '("MM3_b" "c_39_p") 8.66667
+mr_pp 'r "rVSS_81" '("MM4_b" "MM3_b") 0.01
+mr_pp 'r "rVSS_82" '("MM2_b" "MM3_b") 0.01
+mr_pp 'r "rVSS_83" '("MM5_b" "MM3_b") 0.01
+
+
+mr_ni "Q" 52.2927 3.38821e-16 1.07206e-15 '( "MM2_d" "MM3_d" "MM6_d" "MM7_d" )
+mr_pp 'c "ciQ_58" '("MM2_d" "VSS") 8.57028e-20
+mr_pp 'c "ciQ_59" '("MM3_d" "VSS") 8.2077e-20
+mr_pp 'c "ciQ_60" '("Q_34" "VSS") 0.00354295f
+mr_pp 'c "ciQ_61" '("Q_33" "VSS") 0.00175021f
+mr_pp 'c "ciQ_62" '("Q_29" "VSS") 0.0211491f
+mr_pp 'c "ciQ_63" '("c_61_n" "VSS") 0.0887863f
+mr_pp 'c "ciQ_64" '("c_66_p" "VSS") 0.0210221f
+mr_pp 'c "ciQ_65" '("c_58_n" "VSS") 0.00235231f
+mr_pp 'c "ciQ_66" '("c_65_p" "VSS") 0.014751f
+mr_pp 'c "ciQ_67" '("c_57_n" "VSS") 0.00657298f
+mr_pp 'c "ciQ_68" '("Q_10" "VSS") 0.0162458f
+mr_pp 'c "ciQ_69" '("c_97_p" "VSS") 0.0286638f
+mr_pp 'c "ciQ_70" '("c_78_p" "VSS") 0.0043462f
+mr_pp 'c "ciQ_71" '("c_56_n" "VSS") 0.100505f
+mr_pp 'c "ciQ_72" '("c_52_n" "VSS") 0.0289654f
+mr_pp 'r "rQ_73" '("Q_29" "Q") 0.207002
+mr_pp 'r "rQ_74" '("Q_28" "Q_34") 0.0716458
+mr_pp 'r "rQ_75" '("c_61_n" "Q_29") 0.0945355
+mr_pp 'r "rQ_76" '("c_61_n" "Q_28") 1.53085
+mr_pp 'r "rQ_77" '("Q_22" "MM6_d") 1.40667
+mr_pp 'r "rQ_78" '("Q_22" "MM7_d") 1.40667
+mr_pp 'r "rQ_79" '("Q_22" "Q_24") 8.66667
+mr_pp 'r "rQ_80" '("c_66_p" "Q_24") 0.726677
+mr_pp 'r "rQ_81" '("c_66_p" "Q_22") 8.66667
+mr_pp 'r "rQ_82" '("Q_19" "Q_34") 0.0186195
+mr_pp 'r "rQ_83" '("Q_19" "c_66_p") 1.68247
+mr_pp 'r "rQ_84" '("Q_17" "MM2_d") 2.81333
+mr_pp 'r "rQ_85" '("c_58_n" "Q_17") 8.66667
+mr_pp 'r "rQ_86" '("Q_14" "c_58_n") 0.211816
+mr_pp 'r "rQ_87" '("Q_13" "Q_33") 0.0716458
+mr_pp 'r "rQ_88" '("c_65_p" "Q_34") 0.0716458
+mr_pp 'r "rQ_89" '("c_65_p" "Q_13") 0.491029
+mr_pp 'r "rQ_90" '("Q_10" "Q_14") 0.0945355
+mr_pp 'r "rQ_91" '("Q_10" "c_57_n") 0.284026
+mr_pp 'r "rQ_92" '("c_97_p" "Q_33") 0.0186195
+mr_pp 'r "rQ_93" '("Q_8" "c_57_n") 0.0945355
+mr_pp 'r "rQ_94" '("Q_8" "c_97_p") 0.524727
+mr_pp 'r "rQ_95" '("c_56_n" "Q_33") 0.0716458
+mr_pp 'r "rQ_96" '("c_56_n" "c_78_p") 2.00225
+mr_pp 'r "rQ_97" '("Q_4" "MM3_d") 2.81333
+mr_pp 'r "rQ_98" '("c_52_n" "Q_4") 8.66667
+mr_pp 'r "rQ_99" '("Q_1" "c_78_p") 0.0945355
+mr_pp 'r "rQ_100" '("Q_1" "c_52_n") 0.823195
+
+
+mr_ni "NET20" 65.5375 2.19462e-16 1.29083e-15 '( "MM0_d" "MM1_d" "MM6_s" "MM7_s" )
+mr_pp 'c "ciNET20_55" '("c_138_n" "VSS") 1.87327e-19
+mr_pp 'c "ciNET20_56" '("c_135_n" "VSS") 0.0335675f
+mr_pp 'c "ciNET20_57" '("c_123_n" "VSS") 0.0035936f
+mr_pp 'c "ciNET20_58" '("c_122_n" "VSS") 0.0322251f
+mr_pp 'c "ciNET20_59" '("c_119_n" "VSS") 0.0331427f
+mr_pp 'c "ciNET20_60" '("c_131_n" "VSS") 0.00277439f
+mr_pp 'c "ciNET20_61" '("c_115_n" "VSS") 0.107128f
+mr_pp 'c "ciNET20_62" '("c_110_n" "VSS") 0.00684342f
+mr_pp 'r "rNET20_63" '("c_138_n" "NET20") 1.40667
+mr_pp 'r "rNET20_64" '("c_138_n" "NET20_27") 8.66667
+mr_pp 'r "rNET20_65" '("c_135_n" "NET20_27") 0.662163
+mr_pp 'r "rNET20_66" '("c_135_n" "c_138_n") 8.66667
+mr_pp 'r "rNET20_67" '("NET20_21" "NET20_27") 0.882884
+mr_pp 'r "rNET20_68" '("c_122_n" "NET20_21") 0.0945355
+mr_pp 'r "rNET20_69" '("c_122_n" "c_123_n") 0.414005
+mr_pp 'r "rNET20_70" '("NET20_15" "MM7_s") 1.40667
+mr_pp 'r "rNET20_71" '("NET20_15" "NET20_17") 8.66667
+mr_pp 'r "rNET20_72" '("c_119_n" "NET20_17") 0.662163
+mr_pp 'r "rNET20_73" '("c_119_n" "NET20_15") 8.66667
+mr_pp 'r "rNET20_74" '("NET20_12" "c_123_n") 0.0945355
+mr_pp 'r "rNET20_75" '("NET20_12" "NET20_17") 0.882884
+mr_pp 'r "rNET20_76" '("NET20_11" "c_119_n") 0.635887
+mr_pp 'r "rNET20_77" '("c_115_n" "NET20_11") 0.0945355
+mr_pp 'r "rNET20_78" '("c_115_n" "c_131_n") 1.96817
+mr_pp 'r "rNET20_79" '("NET20_4" "MM1_d") 1.40667
+mr_pp 'r "rNET20_80" '("NET20_4" "MM0_d") 1.40667
+mr_pp 'r "rNET20_81" '("NET20_4" "NET20_6") 8.66667
+mr_pp 'r "rNET20_82" '("c_110_n" "NET20_6") 0.726677
+mr_pp 'r "rNET20_83" '("c_110_n" "NET20_4") 8.66667
+mr_pp 'r "rNET20_84" '("NET20_1" "c_131_n") 0.0945355
+mr_pp 'r "rNET20_85" '("NET20_1" "c_110_n") 0.69784
+mr_pp 'r "rNET20_86" '("MM6_s" "NET20") 0.01
+
+
+mr_ni "C" 688.758 1.89246e-16 5.31526e-16 '( "MM0_g" "MM3_g" )
+mr_pp 'c "ciC_30" '("C_40" "VSS") 0.00579244f
+mr_pp 'c "ciC_31" '("c_182_n" "VSS") 0.00433473f
+mr_pp 'c "ciC_32" '("c_181_n" "VSS") 0.0235985f
+mr_pp 'c "ciC_33" '("c_186_p" "VSS") 0.0106771f
+mr_pp 'c "ciC_34" '("MM3_g" "VSS") 0.0459467f
+mr_pp 'c "ciC_35" '("MM0_g" "VSS") 0.0147092f
+mr_pp 'c "ciC_36" '("c_166_n" "VSS") 0.0644706f
+mr_pp 'c "ciC_37" '("c_175_n" "VSS") 0.0143321f
+mr_pp 'c "ciC_38" '("c_165_n" "VSS") 0.00538468f
+mr_pp 'r "rC_39" '("C_38" "C_40") 8.925
+mr_pp 'r "rC_40" '("c_181_n" "c_182_n") 12.8957
+mr_pp 'r "rC_41" '("c_186_p" "C_40") 0.898551
+mr_pp 'r "rC_42" '("c_186_p" "C_44") 47.175
+mr_pp 'r "rC_43" '("MM3_g" "C_43") 284.325
+mr_pp 'r "rC_44" '("C_28" "C_38") 0.898551
+mr_pp 'r "rC_45" '("C_28" "c_181_n") 102
+mr_pp 'r "rC_46" '("MM0_g" "c_182_n") 181.05
+mr_pp 'r "rC_47" '("c_175_n" "C_44") 14.8294
+mr_pp 'r "rC_48" '("c_175_n" "C_43") 14.8294
+mr_pp 'r "rC_49" '("c_165_n" "c_166_n") 0.104773
+mr_pp 'r "rC_50" '("c_165_n" "c_175_n") 20
+mr_pp 'r "rC_51" '("C" "c_166_n") 0.827047
+
+
+mr_ni "D" 691.447 1.47495e-16 5.60249e-16 '( "MM1_g" "MM5_g" )
+mr_pp 'c "ciD_32" '("c_222_n" "VSS") 0.00467718f
+mr_pp 'c "ciD_33" '("c_210_n" "VSS") 0.0289867f
+mr_pp 'c "ciD_34" '("MM1_g" "VSS") 0.0123448f
+mr_pp 'c "ciD_35" '("MM5_g" "VSS") 0.0616775f
+mr_pp 'c "ciD_36" '("c_203_n" "VSS") 0.0159269f
+mr_pp 'c "ciD_37" '("D" "VSS") 0.0207146f
+mr_pp 'c "ciD_38" '("c_201_n" "VSS") 0.00316756f
+mr_pp 'r "rD_39" '("c_210_n" "c_222_n") 16.2415
+mr_pp 'r "rD_40" '("MM1_g" "c_222_n") 170.85
+mr_pp 'r "rD_41" '("D_27" "D_35") 8.68187
+mr_pp 'r "rD_42" '("D_27" "c_210_n") 135.15
+mr_pp 'r "rD_43" '("D_23" "D_35") 8.68187
+mr_pp 'r "rD_44" '("D_23" "MM5_g") 321.3
+mr_pp 'r "rD_45" '("c_203_n" "D_35") 9.9
+mr_pp 'r "rD_46" '("D_16" "c_203_n") 20
+mr_pp 'r "rD_47" '("c_201_n" "D_16") 0.103588
+mr_pp 'r "rD_48" '("c_201_n" "D") 0.538206
+
+
+mr_ni "A" 754.893 1.55753e-16 5.66264e-16 '( "MM2_g" "MM7_g" )
+mr_pp 'c "ciA_32" '("c_240_n" "VSS") 0.00297125f
+mr_pp 'c "ciA_33" '("c_257_p" "VSS") 0.00121639f
+mr_pp 'c "ciA_34" '("c_238_n" "VSS") 0.00505367f
+mr_pp 'c "ciA_35" '("c_255_p" "VSS") 0.00594969f
+mr_pp 'c "ciA_36" '("MM2_g" "VSS") 0.0153518f
+mr_pp 'c "ciA_37" '("MM7_g" "VSS") 0.0455551f
+mr_pp 'c "ciA_38" '("c_233_n" "VSS") 0.0324823f
+mr_pp 'c "ciA_39" '("c_232_n" "VSS") 0.0147589f
+mr_pp 'c "ciA_40" '("c_231_n" "VSS") 0.00947308f
+mr_pp 'c "ciA_41" '("c_229_n" "VSS") 0.00374343f
+mr_pp 'c "ciA_42" '("c_228_n" "VSS") 0.0191975f
+mr_pp 'r "rA_43" '("A_40" "c_240_n") 7.956
+mr_pp 'r "rA_44" '("c_255_p" "c_238_n") 10.03
+mr_pp 'r "rA_45" '("c_255_p" "c_240_n") 33.15
+mr_pp 'r "rA_46" '("MM2_g" "A_40") 102
+mr_pp 'r "rA_47" '("A_27" "c_257_p") 6.47871
+mr_pp 'r "rA_48" '("A_27" "MM7_g") 349.35
+mr_pp 'r "rA_49" '("c_233_n" "c_257_p") 6.47871
+mr_pp 'r "rA_50" '("c_233_n" "c_238_n") 163.2
+mr_pp 'r "rA_51" '("c_231_n" "c_257_p") 1.6837
+mr_pp 'r "rA_52" '("c_231_n" "c_232_n") 39.525
+mr_pp 'r "rA_53" '("A_17" "c_232_n") 14.4411
+mr_pp 'r "rA_54" '("c_229_n" "A_17") 20
+mr_pp 'r "rA_55" '("c_228_n" "c_229_n") 0.10352
+mr_pp 'r "rA_56" '("c_228_n" "A") 0.495843
+
+
+mr_ni "B" 762.746 2.24184e-16 5.41233e-16 '( "MM4_g" "MM6_g" )
+mr_pp 'c "ciB_22" '("B_37" "VSS") 0.00453766f
+mr_pp 'c "ciB_23" '("c_280_n" "VSS") 0.0296499f
+mr_pp 'c "ciB_24" '("c_279_n" "VSS") 0.00121462f
+mr_pp 'c "ciB_25" '("c_270_n" "VSS") 0.0103899f
+mr_pp 'c "ciB_26" '("MM6_g" "VSS") 0.0123178f
+mr_pp 'c "ciB_27" '("MM4_g" "VSS") 0.0671256f
+mr_pp 'c "ciB_28" '("c_265_n" "VSS") 0.0147708f
+mr_pp 'c "ciB_29" '("B" "VSS") 0.0765761f
+mr_pp 'c "ciB_30" '("c_262_n" "VSS") 0.00760128f
+mr_pp 'r "rB_31" '("c_280_n" "B_37") 16.2415
+mr_pp 'r "rB_32" '("B_34" "c_279_n") 1.6837
+mr_pp 'r "rB_33" '("c_270_n" "B_34") 40.8
+mr_pp 'r "rB_34" '("MM6_g" "B_37") 170.85
+mr_pp 'r "rB_35" '("B_27" "c_279_n") 6.47871
+mr_pp 'r "rB_36" '("B_27" "c_280_n") 135.15
+mr_pp 'r "rB_37" '("B_23" "c_279_n") 6.47871
+mr_pp 'r "rB_38" '("B_23" "MM4_g") 349.35
+mr_pp 'r "rB_39" '("c_265_n" "c_270_n") 14.4411
+mr_pp 'r "rB_40" '("B_16" "c_265_n") 20
+mr_pp 'r "rB_41" '("c_262_n" "B_16") 0.10352
+mr_pp 'r "rB_42" '("c_262_n" "B") 1.16884
+
+
+mr_ni "NET26" 4.22 0 0 '( "MM5_d" "MM3_s" )
+mr_pp 'r "rNET26_0" '("MM5_d" "NET26") 4.22
+mr_pp 'r "rNET26_1" '("MM3_s" "NET26") 0.01
+
+
+mr_ni "NET25" 4.22 0 0 '( "MM4_d" "MM2_s" )
+mr_pp 'r "rNET25_0" '("MM4_d" "NET25") 4.22
+mr_pp 'r "rNET25_1" '("MM2_s" "NET25") 0.01
+
+mr_pp 'c "cc_1" '("c_1_p" "c_110_n") 0.0881962f
+mr_pp 'c "cc_2" '("c_2_p" "c_110_n") 0.00214661f
+mr_pp 'c "cc_3" '("c_3_p" "c_110_n") 0.0881962f
+mr_pp 'c "cc_4" '("c_4_p" "c_110_n") 0.00806557f
+mr_pp 'c "cc_5" '("MM0_s" "c_110_n") 0.00806557f
+mr_pp 'c "cc_6" '("c_3_p" "c_115_n") 0.00428551f
+mr_pp 'c "cc_7" '("c_4_p" "c_115_n") 6.7065e-19
+mr_pp 'c "cc_8" '("c_8_p" "c_115_n") 0.0100605f
+mr_pp 'c "cc_9" '("c_9_p" "c_115_n") 6.7065e-19
+mr_pp 'c "cc_10" '("c_8_p" "c_119_n") 0.051283f
+mr_pp 'c "cc_11" '("c_9_p" "c_119_n") 0.00342833f
+mr_pp 'c "cc_12" '("c_12_p" "c_119_n") 0.0284438f
+mr_pp 'c "cc_13" '("c_13_p" "c_122_n") 0.00160134f
+mr_pp 'c "cc_14" '("c_13_p" "c_123_n") 0.00331759f
+mr_pp 'c "cc_15" '("c_1_p" "MM1_d") 0.00806557f
+mr_pp 'c "cc_16" '("c_3_p" "MM1_d") 0.00806557f
+mr_pp 'c "cc_17" '("c_4_p" "MM1_d") 0.0234867f
+mr_pp 'c "cc_18" '("MM0_s" "MM1_d") 0.0234867f
+mr_pp 'c "cc_19" '("c_8_p" "MM7_s") 0.00302262f
+mr_pp 'c "cc_20" '("c_1_p" "c_165_n") 5.98478e-19
+mr_pp 'c "cc_21" '("c_21_p" "c_166_n") 0.00377625f
+mr_pp 'c "cc_22" '("c_1_p" "c_166_n") 8.00181e-19
+mr_pp 'c "cc_23" '("c_1_p" "MM0_g") 0.0375757f
+mr_pp 'c "cc_24" '("c_2_p" "MM0_g") 6.17712e-19
+mr_pp 'c "cc_25" '("MM0_s" "MM0_g") 0.0927057f
+mr_pp 'c "cc_26" '("c_2_p" "MM1_g") 6.17712e-19
+mr_pp 'c "cc_27" '("c_3_p" "MM1_g") 0.0314593f
+mr_pp 'c "cc_28" '("c_4_p" "MM1_g") 0.0927057f
+mr_pp 'c "cc_29" '("c_29_p" "c_52_n") 0.00214661f
+mr_pp 'c "cc_30" '("c_30_p" "c_52_n") 0.0150711f
+mr_pp 'c "cc_31" '("c_31_p" "c_52_n") 0.00166127f
+mr_pp 'c "cc_32" '("c_32_p" "c_52_n") 0.0261758f
+mr_pp 'c "cc_33" '("c_30_p" "c_56_n") 0.00256023f
+mr_pp 'c "cc_34" '("c_34_p" "c_57_n") 0.00426012f
+mr_pp 'c "cc_35" '("c_34_p" "c_58_n") 0.00214661f
+mr_pp 'c "cc_36" '("c_36_p" "c_58_n") 0.0148123f
+mr_pp 'c "cc_37" '("c_37_p" "c_58_n") 0.00113118f
+mr_pp 'c "cc_38" '("c_36_p" "c_61_n") 0.00256023f
+mr_pp 'c "cc_39" '("c_39_p" "c_61_n") 0.00597388f
+mr_pp 'c "cc_40" '("c_30_p" "MM3_d") 0.00166127f
+mr_pp 'c "cc_41" '("c_36_p" "MM2_d") 0.00233813f
+mr_pp 'c "cc_42" '("c_42_p" "c_166_n") 0.00363222f
+mr_pp 'c "cc_43" '("c_32_p" "c_166_n") 0.00356331f
+mr_pp 'c "cc_44" '("c_29_p" "MM3_g") 0.00148251f
+mr_pp 'c "cc_45" '("c_29_p" "MM5_g") 6.17712e-19
+mr_pp 'c "cc_46" '("c_30_p" "MM5_g") 0.0245224f
+mr_pp 'c "cc_47" '("c_31_p" "MM5_g") 0.0476485f
+mr_pp 'c "cc_48" '("c_34_p" "MM2_g") 0.00148251f
+mr_pp 'c "cc_49" '("c_34_p" "MM4_g") 0.00148251f
+mr_pp 'c "cc_50" '("c_36_p" "MM4_g") 0.0265857f
+mr_pp 'c "cc_51" '("c_37_p" "MM4_g") 0.0476485f
+mr_pp 'c "cc_52" '("c_65_p" "c_115_n") 0.00750803f
+mr_pp 'c "cc_53" '("c_66_p" "c_115_n") 0.00633425f
+mr_pp 'c "cc_54" '("c_56_n" "c_131_n") 0.00750803f
+mr_pp 'c "cc_55" '("c_66_p" "c_119_n") 0.112062f
+mr_pp 'c "cc_56" '("MM6_d" "c_119_n") 0.00806557f
+mr_pp 'c "cc_57" '("c_66_p" "c_122_n") 0.00256023f
+mr_pp 'c "cc_58" '("c_66_p" "c_135_n") 0.0881962f
+mr_pp 'c "cc_59" '("c_61_n" "c_135_n") 6.83259e-19
+mr_pp 'c "cc_60" '("MM6_d" "c_135_n") 0.00806557f
+mr_pp 'c "cc_61" '("c_66_p" "c_138_n") 0.00806557f
+mr_pp 'c "cc_62" '("MM6_d" "c_138_n") 0.0234867f
+mr_pp 'c "cc_63" '("c_66_p" "MM7_s") 0.00806557f
+mr_pp 'c "cc_64" '("MM6_d" "MM7_s") 0.0234867f
+mr_pp 'c "cc_65" '("c_78_p" "c_165_n") 0.0100093f
+mr_pp 'c "cc_66" '("c_78_p" "c_175_n") 0.00238286f
+mr_pp 'c "cc_67" '("c_52_n" "MM3_g") 0.0471507f
+mr_pp 'c "cc_68" '("c_56_n" "MM3_g") 0.00958688f
+mr_pp 'c "cc_69" '("MM3_d" "MM3_g") 0.0476485f
+mr_pp 'c "cc_70" '("c_56_n" "c_201_n") 0.00650049f
+mr_pp 'c "cc_71" '("c_56_n" "D") 0.0247664f
+mr_pp 'c "cc_72" '("c_56_n" "c_203_n") 0.00186085f
+mr_pp 'c "cc_73" '("c_56_n" "MM5_g") 0.0122773f
+mr_pp 'c "cc_74" '("c_56_n" "c_228_n") 0.0252579f
+mr_pp 'c "cc_75" '("c_65_p" "c_229_n") 0.00758234f
+mr_pp 'c "cc_76" '("c_66_p" "c_229_n") 0.00671213f
+mr_pp 'c "cc_77" '("c_65_p" "c_231_n") 0.00351303f
+mr_pp 'c "cc_78" '("c_65_p" "c_232_n") 0.00210233f
+mr_pp 'c "cc_79" '("c_65_p" "c_233_n") 0.0131094f
+mr_pp 'c "cc_80" '("c_66_p" "c_233_n") 0.0577691f
+mr_pp 'c "cc_81" '("MM6_d" "MM7_g") 0.0927057f
+mr_pp 'c "cc_82" '("c_58_n" "MM2_g") 0.0188729f
+mr_pp 'c "cc_83" '("MM2_d" "MM2_g") 0.0480706f
+mr_pp 'c "cc_84" '("c_97_p" "c_238_n") 0.0048092f
+mr_pp 'c "cc_85" '("c_65_p" "c_238_n") 0.00127451f
+mr_pp 'c "cc_86" '("c_97_p" "c_240_n") 0.00389289f
+mr_pp 'c "cc_87" '("c_65_p" "c_240_n") 4.4494e-19
+mr_pp 'c "cc_88" '("c_66_p" "c_262_n") 0.00671f
+mr_pp 'c "cc_89" '("c_61_n" "c_262_n") 0.00548352f
+mr_pp 'c "cc_90" '("c_61_n" "B") 0.0465589f
+mr_pp 'c "cc_91" '("c_61_n" "c_265_n") 0.00175167f
+mr_pp 'c "cc_92" '("c_66_p" "MM4_g") 0.0334178f
+mr_pp 'c "cc_93" '("c_61_n" "MM4_g") 0.0132244f
+mr_pp 'c "cc_94" '("c_66_p" "MM6_g") 0.0338452f
+mr_pp 'c "cc_95" '("MM6_d" "MM6_g") 0.0927057f
+mr_pp 'c "cc_96" '("c_61_n" "c_270_n") 0.00348113f
+mr_pp 'c "cc_97" '("c_110_n" "MM0_g") 0.0351845f
+mr_pp 'c "cc_98" '("MM1_d" "MM0_g") 0.0927057f
+mr_pp 'c "cc_99" '("c_131_n" "c_181_n") 0.00530301f
+mr_pp 'c "cc_100" '("c_110_n" "c_182_n") 0.00530301f
+mr_pp 'c "cc_101" '("c_115_n" "c_201_n") 0.00792014f
+mr_pp 'c "cc_102" '("c_115_n" "D") 0.029089f
+mr_pp 'c "cc_103" '("c_115_n" "c_203_n") 0.00203702f
+mr_pp 'c "cc_104" '("c_110_n" "MM1_g") 0.0338452f
+mr_pp 'c "cc_105" '("MM1_d" "MM1_g") 0.0927057f
+mr_pp 'c "cc_106" '("c_110_n" "c_210_n") 0.0083932f
+mr_pp 'c "cc_107" '("c_115_n" "c_210_n") 0.00966103f
+mr_pp 'c "cc_108" '("c_115_n" "c_228_n") 0.0234051f
+mr_pp 'c "cc_109" '("c_115_n" "c_229_n") 0.00645859f
+mr_pp 'c "cc_110" '("c_115_n" "c_231_n") 0.00198147f
+mr_pp 'c "cc_111" '("c_115_n" "c_232_n") 0.00206737f
+mr_pp 'c "cc_112" '("c_115_n" "MM7_g") 0.0022415f
+mr_pp 'c "cc_113" '("c_119_n" "MM7_g") 0.044518f
+mr_pp 'c "cc_114" '("c_122_n" "MM7_g") 7.41567e-19
+mr_pp 'c "cc_115" '("MM7_s" "MM7_g") 0.0927057f
+mr_pp 'c "cc_116" '("c_122_n" "MM6_g") 7.41567e-19
+mr_pp 'c "cc_117" '("c_135_n" "MM6_g") 0.0314593f
+mr_pp 'c "cc_118" '("c_138_n" "MM6_g") 0.0927057f
+mr_pp 'c "cc_119" '("c_135_n" "c_270_n") 0.00100719f
+mr_pp 'c "cc_120" '("c_165_n" "c_201_n") 8.81848e-19
+mr_pp 'c "cc_121" '("c_175_n" "c_201_n") 0.00201219f
+mr_pp 'c "cc_122" '("c_175_n" "c_203_n") 0.0334011f
+mr_pp 'c "cc_123" '("c_186_p" "c_203_n") 4.75475e-19
+mr_pp 'c "cc_124" '("c_165_n" "MM5_g") 0.00216501f
+mr_pp 'c "cc_125" '("c_175_n" "MM5_g") 5.37582e-19
+mr_pp 'c "cc_126" '("MM3_g" "MM5_g") 0.0334011f
+mr_pp 'c "cc_127" '("MM0_g" "MM1_g") 0.00816149f
+mr_pp 'c "cc_128" '("c_186_p" "c_210_n") 0.0334011f
+mr_pp 'c "cc_129" '("c_181_n" "c_210_n") 0.00801212f
+mr_pp 'c "cc_130" '("MM0_g" "c_222_n") 0.00103823f
+mr_pp 'c "cc_131" '("c_182_n" "c_222_n") 0.00801212f
+mr_pp 'c "cc_132" '("c_201_n" "c_228_n") 3.66564e-19
+mr_pp 'c "cc_133" '("D" "c_228_n") 0.00136561f
+mr_pp 'c "cc_134" '("D" "c_229_n") 3.89339e-19
+mr_pp 'c "cc_135" '("c_233_n" "MM4_g") 0.0137772f
+mr_pp 'c "cc_136" '("MM2_g" "MM4_g") 0.0433544f
+mr_pp 'c "cc_137" '("c_255_p" "MM4_g") 0.0095764f
+mr_pp 'c "cc_138" '("MM7_g" "MM6_g") 0.00816149f
+mr_pp 'c "cc_139" '("c_257_p" "c_279_n") 0.0137772f
+mr_pp 'c "cc_140" '("MM7_g" "c_280_n") 0.0137772f
+mgc_rve_cell_end
+

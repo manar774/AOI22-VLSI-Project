@@ -1,0 +1,368 @@
+                  ##################################################
+                  ##                                              ##
+                  ##                 Calibre xRC                  ##
+                  ##                                              ##
+                  ##          Export Lumped Parameters            ##
+                  ##                                              ##
+                  ##################################################
+ 
+ 
+ 
+LAYOUT NAME:              AOI22
+RULE FILE NAME:           rules
+CREATION TIME:            Wed Jan  1 11:32:52 2025
+ 
+UNITS:                    Resistance  = ohm
+                          Capacitance = farad
+                          Time        = ns
+ 
+ 
+---------------------------------------------------------------------------------
+CELL NAME:                AOI22
+ 
+Netid      R(UpperBound)      Cvalue      %Coupled    RC(UpperBound)   Netname
+---------+---------------+-------------+-------------+--------------+------------
+1                     0.0   1.18346e-15       52.8462            0.0  VDD
+            - Coupled nets
+               c_110:n,c_110:n,c_110:n,c_110:n,c_110:n,c_115:n,c_115:n,c_115:n,c_115:n,c_119:n,c_119:n,c_119:n,c_122:n,c_123:n,MM1:d,MM1:d,MM1:d,MM1:d,MM7:s,c_165:n,c_166:n,c_166:n,MM0:g,MM0:g,MM0:g,MM1:g,MM1:g,MM1:g
+            - Intrinsic Capacitance
+               5.58049e-16
+            - Coupled capacitance
+               8.81962e-17   netid: c_110:n
+               2.14661e-18   netid: c_110:n
+               8.81962e-17   netid: c_110:n
+               8.06557e-18   netid: c_110:n
+               8.06557e-18   netid: c_110:n
+               4.28551e-18   netid: c_115:n
+                6.7065e-19   netid: c_115:n
+               1.00605e-17   netid: c_115:n
+                6.7065e-19   netid: c_115:n
+                5.1283e-17   netid: c_119:n
+               3.42833e-18   netid: c_119:n
+               2.84438e-17   netid: c_119:n
+               1.60134e-18   netid: c_122:n
+               3.31759e-18   netid: c_123:n
+               8.06557e-18   netid: MM1:d
+               8.06557e-18   netid: MM1:d
+               2.34867e-17   netid: MM1:d
+               2.34867e-17   netid: MM1:d
+               3.02262e-18   netid: MM7:s
+               5.98478e-19   netid: c_165:n
+               3.77625e-18   netid: c_166:n
+               8.00181e-19   netid: c_166:n
+               3.75757e-17   netid: MM0:g
+               6.17712e-19   netid: MM0:g
+               9.27057e-17   netid: MM0:g
+               6.17712e-19   netid: MM1:g
+               3.14593e-17   netid: MM1:g
+               9.27057e-17   netid: MM1:g
+
+
+2                     0.0    9.0879e-16       26.5369            0.0  VSS
+            - Coupled nets
+               c_52:n,c_52:n,c_52:n,c_52:n,c_56:n,c_57:n,c_58:n,c_58:n,c_58:n,c_61:n,c_61:n,MM3:d,MM2:d,c_166:n,c_166:n,MM3:g,MM5:g,MM5:g,MM5:g,MM2:g,MM4:g,MM4:g,MM4:g
+            - Intrinsic Capacitance
+               6.67626e-16
+            - Coupled capacitance
+               2.14661e-18   netid: c_52:n
+               1.50711e-17   netid: c_52:n
+               1.66127e-18   netid: c_52:n
+               2.61758e-17   netid: c_52:n
+               2.56023e-18   netid: c_56:n
+               4.26012e-18   netid: c_57:n
+               2.14661e-18   netid: c_58:n
+               1.48123e-17   netid: c_58:n
+               1.13118e-18   netid: c_58:n
+               2.56023e-18   netid: c_61:n
+               5.97388e-18   netid: c_61:n
+               1.66127e-18   netid: MM3:d
+               2.33813e-18   netid: MM2:d
+               3.63222e-18   netid: c_166:n
+               3.56331e-18   netid: c_166:n
+               1.48251e-18   netid: MM3:g
+               6.17712e-19   netid: MM5:g
+               2.45224e-17   netid: MM5:g
+               4.76485e-17   netid: MM5:g
+               1.48251e-18   netid: MM2:g
+               1.48251e-18   netid: MM4:g
+               2.65857e-17   netid: MM4:g
+               4.76485e-17   netid: MM4:g
+
+
+3                     0.0   1.41089e-15       75.9852            0.0  Q
+            - Coupled nets
+               c_29:p,c_30:p,c_31:p,c_32:p,c_30:p,c_34:p,c_34:p,c_36:p,c_37:p,c_36:p,c_39:p,c_30:p,c_36:p,c_115:n,c_115:n,c_131:n,c_119:n,c_119:n,c_122:n,c_135:n,c_135:n,c_135:n,c_138:n,c_138:n,MM7:s,MM7:s,c_165:n,c_175:n,MM3:g,MM3:g,MM3:g,c_201:n,D,c_203:n,MM5:g,c_228:n,c_229:n,c_229:n,c_231:n,c_232:n,c_233:n,c_233:n,MM7:g,MM2:g,MM2:g,c_238:n,c_238:n,c_240:n,c_240:n,c_262:n,c_262:n,B,c_265:n,MM4:g,MM4:g,MM6:g,MM6:g,c_270:n
+            - Intrinsic Capacitance
+               3.38821e-16
+            - Coupled capacitance
+               2.14661e-18   netid: c_29:p
+               1.50711e-17   netid: c_30:p
+               1.66127e-18   netid: c_31:p
+               2.61758e-17   netid: c_32:p
+               2.56023e-18   netid: c_30:p
+               4.26012e-18   netid: c_34:p
+               2.14661e-18   netid: c_34:p
+               1.48123e-17   netid: c_36:p
+               1.13118e-18   netid: c_37:p
+               2.56023e-18   netid: c_36:p
+               5.97388e-18   netid: c_39:p
+               1.66127e-18   netid: c_30:p
+               2.33813e-18   netid: c_36:p
+               7.50803e-18   netid: c_115:n
+               6.33425e-18   netid: c_115:n
+               7.50803e-18   netid: c_131:n
+               1.12062e-16   netid: c_119:n
+               8.06557e-18   netid: c_119:n
+               2.56023e-18   netid: c_122:n
+               8.81962e-17   netid: c_135:n
+               6.83259e-19   netid: c_135:n
+               8.06557e-18   netid: c_135:n
+               8.06557e-18   netid: c_138:n
+               2.34867e-17   netid: c_138:n
+               8.06557e-18   netid: MM7:s
+               2.34867e-17   netid: MM7:s
+               1.00093e-17   netid: c_165:n
+               2.38286e-18   netid: c_175:n
+               4.71507e-17   netid: MM3:g
+               9.58688e-18   netid: MM3:g
+               4.76485e-17   netid: MM3:g
+               6.50049e-18   netid: c_201:n
+               2.47664e-17   netid: D
+               1.86085e-18   netid: c_203:n
+               1.22773e-17   netid: MM5:g
+               2.52579e-17   netid: c_228:n
+               7.58234e-18   netid: c_229:n
+               6.71213e-18   netid: c_229:n
+               3.51303e-18   netid: c_231:n
+               2.10233e-18   netid: c_232:n
+               1.31094e-17   netid: c_233:n
+               5.77691e-17   netid: c_233:n
+               9.27057e-17   netid: MM7:g
+               1.88729e-17   netid: MM2:g
+               4.80706e-17   netid: MM2:g
+                4.8092e-18   netid: c_238:n
+               1.27451e-18   netid: c_238:n
+               3.89289e-18   netid: c_240:n
+                4.4494e-19   netid: c_240:n
+                  6.71e-18   netid: c_262:n
+               5.48352e-18   netid: c_262:n
+               4.65589e-17   netid: B
+               1.75167e-18   netid: c_265:n
+               3.34178e-17   netid: MM4:g
+               1.32244e-17   netid: MM4:g
+               3.38452e-17   netid: MM6:g
+               9.27057e-17   netid: MM6:g
+               3.48113e-18   netid: c_270:n
+
+
+4                     0.0   1.51029e-15       85.4689            0.0  NET20
+            - Coupled nets
+               c_1:p,c_2:p,c_3:p,c_4:p,MM0:s,c_3:p,c_4:p,c_8:p,c_9:p,c_8:p,c_9:p,c_12:p,c_13:p,c_13:p,c_1:p,c_3:p,c_4:p,MM0:s,c_8:p,c_65:p,c_66:p,c_56:n,c_66:p,MM6:d,c_66:p,c_66:p,c_61:n,MM6:d,c_66:p,MM6:d,c_66:p,MM6:d,MM0:g,MM0:g,c_181:n,c_182:n,c_201:n,D,c_203:n,MM1:g,MM1:g,c_210:n,c_210:n,c_228:n,c_229:n,c_231:n,c_232:n,MM7:g,MM7:g,MM7:g,MM7:g,MM6:g,MM6:g,MM6:g,c_270:n
+            - Intrinsic Capacitance
+               2.19462e-16
+            - Coupled capacitance
+               8.81962e-17   netid: c_1:p
+               2.14661e-18   netid: c_2:p
+               8.81962e-17   netid: c_3:p
+               8.06557e-18   netid: c_4:p
+               8.06557e-18   netid: MM0:s
+               4.28551e-18   netid: c_3:p
+                6.7065e-19   netid: c_4:p
+               1.00605e-17   netid: c_8:p
+                6.7065e-19   netid: c_9:p
+                5.1283e-17   netid: c_8:p
+               3.42833e-18   netid: c_9:p
+               2.84438e-17   netid: c_12:p
+               1.60134e-18   netid: c_13:p
+               3.31759e-18   netid: c_13:p
+               8.06557e-18   netid: c_1:p
+               8.06557e-18   netid: c_3:p
+               2.34867e-17   netid: c_4:p
+               2.34867e-17   netid: MM0:s
+               3.02262e-18   netid: c_8:p
+               7.50803e-18   netid: c_65:p
+               6.33425e-18   netid: c_66:p
+               7.50803e-18   netid: c_56:n
+               1.12062e-16   netid: c_66:p
+               8.06557e-18   netid: MM6:d
+               2.56023e-18   netid: c_66:p
+               8.81962e-17   netid: c_66:p
+               6.83259e-19   netid: c_61:n
+               8.06557e-18   netid: MM6:d
+               8.06557e-18   netid: c_66:p
+               2.34867e-17   netid: MM6:d
+               8.06557e-18   netid: c_66:p
+               2.34867e-17   netid: MM6:d
+               3.51845e-17   netid: MM0:g
+               9.27057e-17   netid: MM0:g
+               5.30301e-18   netid: c_181:n
+               5.30301e-18   netid: c_182:n
+               7.92014e-18   netid: c_201:n
+                2.9089e-17   netid: D
+               2.03702e-18   netid: c_203:n
+               3.38452e-17   netid: MM1:g
+               9.27057e-17   netid: MM1:g
+                8.3932e-18   netid: c_210:n
+               9.66103e-18   netid: c_210:n
+               2.34051e-17   netid: c_228:n
+               6.45859e-18   netid: c_229:n
+               1.98147e-18   netid: c_231:n
+               2.06737e-18   netid: c_232:n
+                2.2415e-18   netid: MM7:g
+                4.4518e-17   netid: MM7:g
+               7.41567e-19   netid: MM7:g
+               9.27057e-17   netid: MM7:g
+               7.41567e-19   netid: MM6:g
+               3.14593e-17   netid: MM6:g
+               9.27057e-17   netid: MM6:g
+               1.00719e-18   netid: c_270:n
+
+
+5                     0.0   7.20772e-16        73.744            0.0  C
+            - Coupled nets
+               c_1:p,c_21:p,c_1:p,c_1:p,c_2:p,MM0:s,c_42:p,c_32:p,c_29:p,c_78:p,c_78:p,c_52:n,c_56:n,MM3:d,c_110:n,MM1:d,c_131:n,c_110:n,c_201:n,c_201:n,c_203:n,c_203:n,MM5:g,MM5:g,MM5:g,MM1:g,c_210:n,c_210:n,c_222:n,c_222:n
+            - Intrinsic Capacitance
+               1.89246e-16
+            - Coupled capacitance
+               5.98478e-19   netid: c_1:p
+               3.77625e-18   netid: c_21:p
+               8.00181e-19   netid: c_1:p
+               3.75757e-17   netid: c_1:p
+               6.17712e-19   netid: c_2:p
+               9.27057e-17   netid: MM0:s
+               3.63222e-18   netid: c_42:p
+               3.56331e-18   netid: c_32:p
+               1.48251e-18   netid: c_29:p
+               1.00093e-17   netid: c_78:p
+               2.38286e-18   netid: c_78:p
+               4.71507e-17   netid: c_52:n
+               9.58688e-18   netid: c_56:n
+               4.76485e-17   netid: MM3:d
+               3.51845e-17   netid: c_110:n
+               9.27057e-17   netid: MM1:d
+               5.30301e-18   netid: c_131:n
+               5.30301e-18   netid: c_110:n
+               8.81848e-19   netid: c_201:n
+               2.01219e-18   netid: c_201:n
+               3.34011e-17   netid: c_203:n
+               4.75475e-19   netid: c_203:n
+               2.16501e-18   netid: MM5:g
+               5.37582e-19   netid: MM5:g
+               3.34011e-17   netid: MM5:g
+               8.16149e-18   netid: MM1:g
+               3.34011e-17   netid: c_210:n
+               8.01212e-18   netid: c_210:n
+               1.03823e-18   netid: c_222:n
+               8.01212e-18   netid: c_222:n
+
+
+6                     0.0   7.07744e-16       79.1598            0.0  D
+            - Coupled nets
+               c_2:p,c_3:p,c_4:p,c_29:p,c_30:p,c_31:p,c_56:n,c_56:n,c_56:n,c_56:n,c_115:n,c_115:n,c_115:n,c_110:n,MM1:d,c_110:n,c_115:n,c_165:n,c_175:n,c_175:n,c_186:p,c_165:n,c_175:n,MM3:g,MM0:g,c_186:p,c_181:n,MM0:g,c_182:n,c_228:n,c_228:n,c_229:n
+            - Intrinsic Capacitance
+               1.47495e-16
+            - Coupled capacitance
+               6.17712e-19   netid: c_2:p
+               3.14593e-17   netid: c_3:p
+               9.27057e-17   netid: c_4:p
+               6.17712e-19   netid: c_29:p
+               2.45224e-17   netid: c_30:p
+               4.76485e-17   netid: c_31:p
+               6.50049e-18   netid: c_56:n
+               2.47664e-17   netid: c_56:n
+               1.86085e-18   netid: c_56:n
+               1.22773e-17   netid: c_56:n
+               7.92014e-18   netid: c_115:n
+                2.9089e-17   netid: c_115:n
+               2.03702e-18   netid: c_115:n
+               3.38452e-17   netid: c_110:n
+               9.27057e-17   netid: MM1:d
+                8.3932e-18   netid: c_110:n
+               9.66103e-18   netid: c_115:n
+               8.81848e-19   netid: c_165:n
+               2.01219e-18   netid: c_175:n
+               3.34011e-17   netid: c_175:n
+               4.75475e-19   netid: c_186:p
+               2.16501e-18   netid: c_165:n
+               5.37582e-19   netid: c_175:n
+               3.34011e-17   netid: MM3:g
+               8.16149e-18   netid: MM0:g
+               3.34011e-17   netid: c_186:p
+               8.01212e-18   netid: c_181:n
+               1.03823e-18   netid: MM0:g
+               8.01212e-18   netid: c_182:n
+               3.66564e-19   netid: c_228:n
+               1.36561e-18   netid: c_228:n
+               3.89339e-19   netid: c_229:n
+
+
+7                     0.0   7.22017e-16       78.4281            0.0  A
+            - Coupled nets
+               c_34:p,c_56:n,c_65:p,c_66:p,c_65:p,c_65:p,c_65:p,c_66:p,MM6:d,c_58:n,MM2:d,c_97:p,c_65:p,c_97:p,c_65:p,c_115:n,c_115:n,c_115:n,c_115:n,c_115:n,c_119:n,c_122:n,MM7:s,c_201:n,D,D,MM4:g,MM4:g,MM4:g,MM6:g,c_279:n,c_280:n
+            - Intrinsic Capacitance
+               1.55753e-16
+            - Coupled capacitance
+               1.48251e-18   netid: c_34:p
+               2.52579e-17   netid: c_56:n
+               7.58234e-18   netid: c_65:p
+               6.71213e-18   netid: c_66:p
+               3.51303e-18   netid: c_65:p
+               2.10233e-18   netid: c_65:p
+               1.31094e-17   netid: c_65:p
+               5.77691e-17   netid: c_66:p
+               9.27057e-17   netid: MM6:d
+               1.88729e-17   netid: c_58:n
+               4.80706e-17   netid: MM2:d
+                4.8092e-18   netid: c_97:p
+               1.27451e-18   netid: c_65:p
+               3.89289e-18   netid: c_97:p
+                4.4494e-19   netid: c_65:p
+               2.34051e-17   netid: c_115:n
+               6.45859e-18   netid: c_115:n
+               1.98147e-18   netid: c_115:n
+               2.06737e-18   netid: c_115:n
+                2.2415e-18   netid: c_115:n
+                4.4518e-17   netid: c_119:n
+               7.41567e-19   netid: c_122:n
+               9.27057e-17   netid: MM7:s
+               3.66564e-19   netid: c_201:n
+               1.36561e-18   netid: D
+               3.89339e-19   netid: D
+               1.37772e-17   netid: MM4:g
+               4.33544e-17   netid: MM4:g
+                9.5764e-18   netid: MM4:g
+               8.16149e-18   netid: MM6:g
+               1.37772e-17   netid: c_279:n
+               1.37772e-17   netid: c_280:n
+
+
+8                     0.0   7.65416e-16       70.7109            0.0  B
+            - Coupled nets
+               c_34:p,c_36:p,c_37:p,c_66:p,c_61:n,c_61:n,c_61:n,c_66:p,c_61:n,c_66:p,MM6:d,c_61:n,c_122:n,c_135:n,c_138:n,c_135:n,c_233:n,MM2:g,c_255:p,MM7:g,c_257:p,MM7:g
+            - Intrinsic Capacitance
+               2.24184e-16
+            - Coupled capacitance
+               1.48251e-18   netid: c_34:p
+               2.65857e-17   netid: c_36:p
+               4.76485e-17   netid: c_37:p
+                  6.71e-18   netid: c_66:p
+               5.48352e-18   netid: c_61:n
+               4.65589e-17   netid: c_61:n
+               1.75167e-18   netid: c_61:n
+               3.34178e-17   netid: c_66:p
+               1.32244e-17   netid: c_61:n
+               3.38452e-17   netid: c_66:p
+               9.27057e-17   netid: MM6:d
+               3.48113e-18   netid: c_61:n
+               7.41567e-19   netid: c_122:n
+               3.14593e-17   netid: c_135:n
+               9.27057e-17   netid: c_138:n
+               1.00719e-18   netid: c_135:n
+               1.37772e-17   netid: c_233:n
+               4.33544e-17   netid: MM2:g
+                9.5764e-18   netid: c_255:p
+               8.16149e-18   netid: MM7:g
+               1.37772e-17   netid: c_257:p
+               1.37772e-17   netid: MM7:g
+
+
